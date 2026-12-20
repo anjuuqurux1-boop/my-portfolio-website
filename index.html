@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creative portfolio for graphic design and web development.">
+  <title>ANNU DESIGNER — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="ANNU DESIGNER home">ANNU DESIGNER<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="graphic-design.html">Graphic Design</a>
+        <a href="web-development.html">Web Development</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Available for work</p>
+        <h1>CREATIVE<br><em>WITH PURPOSE.</em></h1>
+        <p class="intro">I shape ideas into memorable identities and digital experiences.</p>
+        <a class="arrow-link" href="#work">Explore my work <span>↘</span></a>
+      </div>
+
+      <div class="portrait-column reveal">
+        <div class="portrait">
+          <img class="loaded" src="Assets/profile.jpeg" alt="ANNU DESIGNER">
+        </div>
+        <p class="portrait-note">01 / ABOUT</p>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading reveal">
+        <p>Selected disciplines</p>
+        <h2>What I do</h2>
+      </div>
+      <div class="discipline-grid">
+        <a class="discipline-card graphic-card reveal" href="graphic-design.html">
+          <span class="card-number">01</span>
+          <div class="card-art" aria-hidden="true">
+            <div class="shape shape-a"></div>
+            <div class="shape shape-b"></div>
+            <div class="shape shape-c"></div>
+          </div>
+          <div class="card-footer">
+            <h3>Graphic<br>Design</h3>
+            <span class="circle-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="discipline-card web-card reveal" href="web-development.html">
+          <span class="card-number">02</span>
+          <div class="browser-art" aria-hidden="true">
+            <div class="browser-bar"><i></i><i></i><i></i></div>
+            <div class="browser-body"><span></span><b></b></div>
+          </div>
+          <div class="card-footer">
+            <h3>Web<br>Development</h3>
+            <span class="circle-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="featured-project reveal">
+        <img class="loaded" src="featured-project.jpg" alt="Featured project">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ANNU DESIGNER</p>
+    <a href="mailto:hello@example.com">hello@example.com ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
